@@ -1,1 +1,0 @@
-import{j as n,L as t}from"./index-Ixeo2gtI.js";const o=()=>n.jsxs("div",{className:"container-x py-32 text-center",children:[n.jsx("h1",{className:"font-display text-4xl font-bold",children:"Vacancy not found"}),n.jsx(t,{to:"/careers",className:"btn-primary mt-6 inline-flex",children:"View all vacancies"})]});export{o as notFoundComponent};

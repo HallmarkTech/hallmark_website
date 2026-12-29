@@ -55,28 +55,18 @@ function CareersPage() {
 
   return (
     <>
-      <section className="container-x pt-16 pb-12">
-        <div className="eyebrow">Careers</div>
-        <h1 className="mt-3 font-display text-5xl md:text-6xl font-bold max-w-4xl">
-          Build your career with <span className="underline-accent">Hallmark</span>.
-        </h1>
-        <p className="mt-6 text-lg text-muted-foreground max-w-3xl">
-          Hallmark Limited is a wholly Malawian-owned enterprise operating from Blantyre and
-          Lilongwe, with a commercial presence in Lusaka, Zambia. We are strengthening our capacity
-          to deliver world-class solutions with precision, smart technology and accountability.
-        </p>
-      </section>
-
-      <section className="container-x pb-20">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <h2 className="font-display text-4xl font-bold">Vacancies</h2>
+      <section className="container-x pt-8 pb-16">
+        <div className="flex flex-wrap items-end justify-between gap-x-4 gap-y-1">
+          <h1 className="font-display text-3xl md:text-4xl font-bold">
+            {openCount > 0 ? "Open vacancies" : "Vacancies"}
+          </h1>
           <p className="text-sm text-muted-foreground" aria-live="polite">
             {openCount > 0
               ? `${openCount} open ${openCount === 1 ? "position" : "positions"}`
               : "All vacancies are currently closed"}
           </p>
         </div>
-        <ul className="mt-8 grid md:grid-cols-2 gap-5">
+        <ul className="mt-5 grid md:grid-cols-2 gap-3 md:gap-4">
           {sorted.map((v) => {
             const closed = isClosed(v, now);
             return (
@@ -84,23 +74,22 @@ function CareersPage() {
                 <Link
                   to="/careers/$slug"
                   params={{ slug: v.slug }}
-                  className={`card-soft group flex h-full flex-col transition hover:border-primary ${closed ? "opacity-75" : ""}`}
+                  className={`card-soft group flex h-full items-center justify-between gap-4 !px-6 !py-4 transition hover:border-primary ${closed ? "opacity-75" : ""}`}
                 >
-                  <div className="flex items-center justify-between gap-4">
-                    <span className="text-sm text-muted-foreground">
+                  <div>
+                    <h2 className="font-display text-lg md:text-xl font-bold transition-colors group-hover:text-primary">
+                      {v.title}
+                    </h2>
+                    <p className="mt-1 text-sm text-muted-foreground">
                       {v.city}, {v.country}
-                    </span>
-                    <VacancyStatus closed={closed} />
-                  </div>
-                  <h3 className="mt-4 font-display text-2xl font-bold transition-colors group-hover:text-primary">
-                    {v.title}
-                  </h3>
-                  <p className="mt-2 text-sm text-muted-foreground">{v.summary}</p>
-                  <div className="mt-auto flex flex-wrap items-center justify-between gap-3 pt-6 text-sm">
-                    <span className="text-muted-foreground">
+                    </p>
+                    <p className="text-sm text-muted-foreground">
                       {closed ? "Closed" : "Apply by"} {formatDeadline(v)}
-                    </span>
-                    <span className="font-medium text-primary">View role →</span>
+                    </p>
+                  </div>
+                  <div className="flex shrink-0 flex-col items-end gap-3">
+                    <VacancyStatus closed={closed} />
+                    <span className="text-sm font-medium text-primary">View role →</span>
                   </div>
                 </Link>
               </li>
