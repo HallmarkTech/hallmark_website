@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { posts } from "@/lib/posts";
 import { breadcrumbsJsonLd } from "@/lib/seo";
 
-export const Route = createFileRoute("/blog")({
+export const Route = createFileRoute("/blog/")({
   head: () => ({
     meta: [
       { title: "Insights & News — Hallmark Limited | African Engineering & ICT" },

@@ -14,6 +14,7 @@ const primaryNav = [
   { to: "/industries", label: "Industries" },
   { to: "/case-studies", label: "Case Studies" },
   { to: "/blog", label: "Insights" },
+  { to: "/careers", label: "Careers" },
   { to: "/contact", label: "Contact" },
 ] as const;
 
@@ -74,10 +75,11 @@ export function SiteHeader() {
           <Link to="/industries" className="rounded-full px-3 py-2 text-sm font-medium text-foreground/75 hover:text-foreground hover:bg-secondary transition" activeProps={{ className: "text-primary bg-secondary" }}>Industries</Link>
           <Link to="/case-studies" className="rounded-full px-3 py-2 text-sm font-medium text-foreground/75 hover:text-foreground hover:bg-secondary transition" activeProps={{ className: "text-primary bg-secondary" }}>Case Studies</Link>
           <Link to="/blog" className="rounded-full px-3 py-2 text-sm font-medium text-foreground/75 hover:text-foreground hover:bg-secondary transition" activeProps={{ className: "text-primary bg-secondary" }}>Insights</Link>
+          <Link to="/careers" className="rounded-full px-3 py-2 text-sm font-medium text-foreground/75 hover:text-foreground hover:bg-secondary transition" activeProps={{ className: "text-primary bg-secondary" }}>Careers</Link>
           <Link to="/contact" className="rounded-full px-3 py-2 text-sm font-medium text-foreground/75 hover:text-foreground hover:bg-secondary transition" activeProps={{ className: "text-primary bg-secondary" }}>Contact</Link>
         </nav>
         <div className="hidden md:flex items-center gap-2">
-          <a href="tel:+265881091909" className="btn-ghost !py-2 !px-4 text-xs">+265 881 091 909</a>
+          <a href="tel:+265881091909" className="btn-ghost lg:hidden xl:inline-flex !py-2 !px-4 text-xs">+265 881 091 909</a>
           <Link to="/contact" className="btn-primary !py-2 !px-4 text-xs">Talk to Sales →</Link>
         </div>
         <button onClick={() => setOpen(!open)} className="lg:hidden rounded-md p-2" aria-label="Menu">

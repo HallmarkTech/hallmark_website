@@ -61,6 +61,51 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://hallmark.mw/careers</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hallmark.mw/careers/commercial-sales-lead</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hallmark.mw/careers/business-solutions-lead</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hallmark.mw/careers/supply-chain-lead</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hallmark.mw/careers/production-lead</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hallmark.mw/careers/human-resources-officer</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hallmark.mw/careers/financial-accountant</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hallmark.mw/careers/country-commercial-lead-zambia</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hallmark.mw/careers/tendering-bids-officer</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://hallmark.mw/contact</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>

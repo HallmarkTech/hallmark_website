@@ -1,3 +1,5 @@
+import { closingTime, type Vacancy } from "./vacancies";
+
 export const SITE = {
   name: "Hallmark Limited",
   tagline: "The Only Way",
@@ -152,5 +154,32 @@ export function breadcrumbsJsonLd(items: { name: string; url: string }[]) {
       name: i.name,
       item: i.url,
     })),
+  };
+}
+
+export function jobPostingJsonLd(v: Vacancy) {
+  const list = (items: string[]) => `<ul>${items.map((i) => `<li>${i}</li>`).join("")}</ul>`;
+  return {
+    "@context": "https://schema.org",
+    "@type": "JobPosting",
+    title: v.title,
+    description: `<p>${v.summary}</p><p>Role and key accountabilities</p>${list(v.accountabilities)}<p>Minimum qualifications and experience</p>${list(v.requirements)}`,
+    datePosted: v.datePosted,
+    validThrough: closingTime(v),
+    url: `https://hallmark.mw/careers/${v.slug}`,
+    hiringOrganization: {
+      "@type": "Organization",
+      name: "Hallmark Limited",
+      sameAs: "https://hallmark.mw",
+      logo: "https://hallmark.mw/logo.png",
+    },
+    jobLocation: {
+      "@type": "Place",
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: v.city,
+        addressCountry: v.country === "Malawi" ? "MW" : "ZM",
+      },
+    },
   };
 }

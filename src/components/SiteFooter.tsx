@@ -34,6 +34,7 @@ export function SiteFooter() {
             <li><Link to="/industries" className="hover:text-accent">Industries</Link></li>
             <li><Link to="/case-studies" className="hover:text-accent">Case Studies</Link></li>
             <li><Link to="/blog" className="hover:text-accent">Insights & News</Link></li>
+            <li><Link to="/careers" className="hover:text-accent">Careers</Link></li>
             <li><Link to="/contact" className="hover:text-accent">Contact</Link></li>
             <li><a href="/sitemap.xml" className="hover:text-accent">Sitemap</a></li>
           </ul>
